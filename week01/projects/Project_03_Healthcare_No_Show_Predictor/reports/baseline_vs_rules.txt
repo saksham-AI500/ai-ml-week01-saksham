@@ -1,0 +1,2 @@
+Baseline No-Show Rate: 20.40%
+Rules Engine Precision: 55.28%

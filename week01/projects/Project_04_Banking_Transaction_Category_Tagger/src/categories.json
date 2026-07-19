@@ -1,0 +1,30 @@
+{
+    "Shopping": [
+        "amazon",
+        "flipkart",
+        "myntra"
+    ],
+    "Food & Dining": [
+        "swiggy",
+        "zomato",
+        "starbucks"
+    ],
+    "Transport": [
+        "uber",
+        "ola",
+        "irctc"
+    ],
+    "Entertainment": [
+        "netflix",
+        "prime",
+        "hotstar"
+    ],
+    "Utilities": [
+        "airtel",
+        "jio",
+        "bescom"
+    ],
+    "Cash Withdrawal": [
+        "atm"
+    ]
+}

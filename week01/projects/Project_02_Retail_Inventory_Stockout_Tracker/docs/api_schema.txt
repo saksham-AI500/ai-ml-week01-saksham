@@ -1,0 +1,21 @@
+REST API: GET /api/inventory/critical
+
+Response Schema:
+{
+  "status": "success",
+  "data": [
+    {
+      "sku_id": "string",
+      "product_name": "string",
+      "category": "string",
+      "current_stock": "integer",
+      "reorder_level": "integer",
+      "revenue_impact": "float",
+      "days_until_stockout": "float"
+    }
+  ],
+  "meta": {
+    "total_critical_skus": "integer",
+    "total_revenue_at_risk": "float"
+  }
+}
